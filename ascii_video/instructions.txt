@@ -1,0 +1,39 @@
+ASCII VIDEO - SHORT GUIDE (VS CODE)
+===================================
+
+1) Python installed hona chahiye (python.org se). Install karte waqt
+   "Add Python to PATH" par tick karo.
+   VS Code bhi installed hona chahiye (code.visualstudio.com se).
+
+2) VS Code kholo -> File > Open Folder...
+   Ek naya folder banao (jaise "ascii_video") aur use open karo.
+
+3) VS Code ke Explorer (left side) me ascii_video.py daalo.
+   Yahan diya hua eyes.mp4 sirf SAMPLE video hai.
+   Apna video add karo (30 second se kam) aur uska naam eyes.mp4 rakh do.
+
+4) VS Code me terminal kholo: menu me Terminal > New Terminal
+   (ya Ctrl + ` dabao). Phir ye commands chalao (sirf pehli baar):
+
+     py -m pip install --upgrade pip
+     py -m pip install opencv-python numpy pygame-ce
+
+   ("py" na chale to "python" likho.)
+
+5) Ab video chalao:
+
+     py ascii_video.py eyes.mp4 160
+
+   - 160 = screen ki chaudai. Chhoti screen ke liye 100 ya 120 likho.
+   - Video 30 second se chhota rakho, jaldi load hoga.
+   - Band karne ke liye window ka X ya ESC dabao.
+
+6) Doosri video chalani ho to eyes.mp4 ki jagah us video ka naam likho:
+
+     py ascii_video.py meri_video.mp4 120
+
+Problem aaye to:
+- "py/python not recognized" -> Python dobara install karo, "Add Python to PATH" tick karo.
+- "No module named cv2/pygame" -> Step 4 ki commands dobara chalao.
+- "video file nahi mili" -> Video isi folder me hai aur naam eyes.mp4 sahi hai, check karo.
+- Terminal me "py" na chale to VS Code ko restart karo.
